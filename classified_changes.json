@@ -1,0 +1,1730 @@
+{
+  "stripe_node": {
+    "source_id": "stripe_node",
+    "source": "Stripe Node.js SDK",
+    "classified": [
+      {
+        "entry_id": "stripe_node-000",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Changing the pinned API version is an enhancement that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-001",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Updating generated code to add support for new capabilities is an enhancement without breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-002",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Preserving stack traces for async operations is an enhancement that does not affect existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-003",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding a new function to match existing functionality is an enhancement with no breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-004",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding a configuration option is an enhancement that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-005",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Making parameters optional is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-006",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Fixing a named export is a bugfix that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-007",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding constructor-based initialization is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-008",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Fixing nested service param exports is a bugfix that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-009",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding type safety to the constructor config is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-010",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Throwing a more descriptive error is a bugfix that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-011",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding compatibility for express is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-012",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Changing the pinned API version may lead to breaking changes, requiring code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-013",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Improving TypeScript support is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-014",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": true,
+        "rationale": "Removing `stripeMethod` and standardizing function arguments is a breaking change that requires code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-015",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Removing per-request host override is a breaking change that requires code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-016",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Improving TypeScript support is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-017",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Converting files is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-018",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Updating tests and types is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-019",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Fixing an export issue is a bugfix that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-020",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Changing the pinned API version may lead to breaking changes, requiring code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-021",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": true,
+        "rationale": "Adding decimal_string support with a new type is a breaking change that requires code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-022",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Throwing an error for wrong webhook parsing is a breaking change that requires code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-023",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding new OAuth Error classes is a breaking change that requires code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-024",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Dropping support for Node 16 is a breaking change that requires code adjustments."
+      },
+      {
+        "entry_id": "stripe_node-025",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding a manual amount type is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-026",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding runtime support for V2 int64 fields is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-027",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Breaking changes due to changes in the Stripe API indicate significant adjustments are needed."
+      },
+      {
+        "entry_id": "stripe_node-028",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Generated changes from multiple pull requests are enhancements that do not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-029",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding a new header is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-030",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Adding agent information is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-031",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Changing the pinned API version is an enhancement that does not introduce breaking changes."
+      },
+      {
+        "entry_id": "stripe_node-032",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Updating generated code is an enhancement that does not break existing functionality."
+      },
+      {
+        "entry_id": "stripe_node-033",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Fixing an error handling issue is a bugfix that does not introduce breaking changes."
+      }
+    ]
+  },
+  "openai_python": {
+    "source_id": "openai_python",
+    "source": "OpenAI Python SDK",
+    "classified": [
+      {
+        "entry_id": "openai_python-000",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without any specific changes that would affect functionality."
+      },
+      {
+        "entry_id": "openai_python-001",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features but does not specify any breaking changes."
+      },
+      {
+        "entry_id": "openai_python-002",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates an API update, which is an enhancement without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-003",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-004",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry corrects an enum value, which is a bug fix and does not break existing functionality."
+      },
+      {
+        "entry_id": "openai_python-005",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-006",
+        "change_type": "deprecation",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry removes a workflow, indicating a deprecation without immediate impact."
+      },
+      {
+        "entry_id": "openai_python-007",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-008",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-009",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds detail to an API component, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-010",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a new type to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-011",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds an event handler implementation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-012",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry allows enqueuing to websockets, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-013",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry supports reconnection in websockets, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-014",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-015",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-016",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates documentation updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-017",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry improves examples, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-018",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-019",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-020",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a new field to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-021",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a new field to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-022",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds support for short-lived tokens, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-023",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry supports sending raw data over websockets, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-024",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry implements a new internal format, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-025",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-026",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-027",
+        "change_type": "deprecation",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry removes a field from the API, indicating a deprecation."
+      },
+      {
+        "entry_id": "openai_python-028",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-029",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-030",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-031",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates documentation updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-032",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates file parameter descriptions, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-033",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-034",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-035",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new fields to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-036",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-037",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry aligns SDK response types with expanded item schemas, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-038",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry sanitizes endpoint path params, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-039",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry makes a type required in a response item, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-040",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-041",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry skips lint on metadata-only changes, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-042",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates gitignore, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-043",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-044",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-045",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-046",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-047",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates refactors, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-048",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry switches from one testing framework to another, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-049",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-050",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-051",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new model slugs to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-052",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a new endpoint to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-053",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a new field to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-054",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new operators to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-055",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-056",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry bumps the minimum version of a dependency, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-057",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses a specific issue with a library, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-058",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-059",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry tweaks CI branches, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-060",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-061",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-062",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds custom voices to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-063",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-064",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-065",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates an API update, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-066",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates manual updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-067",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates manual updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-068",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry improves the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-069",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-070",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry repairs a resource, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-071",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-072",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-073",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-074",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry matches protocols, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-075",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates capitalization, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-076",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-077",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-078",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates an API update, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-079",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-080",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-081",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new tools to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-082",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": true,
+        "rationale": "This entry removes parameters from responses, which is a breaking change that requires code updates."
+      },
+      {
+        "entry_id": "openai_python-083",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-084",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates internal schema fixes, which are bug fixes."
+      },
+      {
+        "entry_id": "openai_python-085",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates manual updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-086",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry re-adds a field, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-087",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-088",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-089",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-090",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry reduces warnings, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-091",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-092",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-093",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a new field to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-094",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-095",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry fixes an enum, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-096",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates documentation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-097",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-098",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-099",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-100",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-101",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-102",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new model options to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-103",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-104",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates code generation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-105",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-106",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-107",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new features to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-108",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-109",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds request options to internal classes, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-110",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates documentation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-111",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates documentation updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-112",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a batch size limit to parameter descriptions, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-113",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry enhances method descriptions, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-114",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates documentation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-115",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-116",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-117",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new features to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-118",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-119",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry resolves a memory leak, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-120",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry preserves method visibility for compatibility checks, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-121",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-122",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry fixes a lint error, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-123",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates documentation updates, which are enhancements."
+      },
+      {
+        "entry_id": "openai_python-124",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry splits documentation, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-125",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates a comment, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-126",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-127",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-128",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds support for images in the batch API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-129",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-130",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-131",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new features to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-132",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates chores, which typically do not affect functionality."
+      },
+      {
+        "entry_id": "openai_python-133",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry bumps dependencies, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-134",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-135",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-136",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds context management to responses, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-137",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry indicates context management for responses, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-138",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry provides a full changelog without specific changes affecting functionality."
+      },
+      {
+        "entry_id": "openai_python-139",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry introduces new features without breaking changes."
+      },
+      {
+        "entry_id": "openai_python-140",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new fields to the API, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-141",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds new actions for responses, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-142",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds a custom JSON encoder, which is an enhancement."
+      },
+      {
+        "entry_id": "openai_python-143",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry addresses bug fixes, which do not introduce breaking changes."
+      },
+      {
+        "entry_id": "openai_python-144",
+        "change_type": "bugfix",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry undoes a change, which is a bug fix."
+      },
+      {
+        "entry_id": "openai_python-145",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry updates a type for an action, which is an enhancement."
+      }
+    ]
+  },
+  "twilio": {
+    "source_id": "twilio",
+    "source": "Twilio Changelog",
+    "classified": [
+      {
+        "entry_id": "twilio-000",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This entry adds support for a new browser without breaking existing functionality."
+      },
+      {
+        "entry_id": "twilio-001",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The addition of a new widget enhances functionality without affecting existing features."
+      },
+      {
+        "entry_id": "twilio-002",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "This change enhances the SIP Trunking feature by providing additional information without breaking existing functionality."
+      },
+      {
+        "entry_id": "twilio-003",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The release of a new version includes enhancements and bug fixes, which do not break existing functionality."
+      },
+      {
+        "entry_id": "twilio-004",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The introduction of Intelligent Alerts enhances the messaging service without affecting existing features."
+      },
+      {
+        "entry_id": "twilio-005",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The major version release may require code changes due to the introduction of new features and compatibility updates."
+      },
+      {
+        "entry_id": "twilio-006",
+        "change_type": "breaking",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "Dropping support for older Node.js versions is a breaking change that likely requires code updates."
+      },
+      {
+        "entry_id": "twilio-007",
+        "change_type": "deprecation",
+        "breaking_risk": "high",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The sunset of the Transit CallerID feature requires users to migrate to a new solution, indicating a high risk of breakage."
+      },
+      {
+        "entry_id": "twilio-008",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The addition of a new feature in the Compliance Toolkit enhances functionality without breaking existing features."
+      },
+      {
+        "entry_id": "twilio-009",
+        "change_type": "enhancement",
+        "breaking_risk": "none",
+        "affects_auth": false,
+        "affects_billing": false,
+        "affects_data_model": false,
+        "rationale": "The introduction of the Consent Management API enhances the platform without affecting existing functionality."
+      }
+    ]
+  }
+}

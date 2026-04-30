@@ -1,0 +1,1120 @@
+{
+  "source_id": "twilio",
+  "entries": [
+    {
+      "entry_id": "twilio-000",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 29, 2026",
+      "published_at": "2026-04-29",
+      "change_title": "Twilio Video now supports the Samsung Internet Browser",
+      "change_body": "Twilio Video logo Apr 29, 2026 GA Video API Twilio Video now supports the Samsung Internet Browser The Twilio Video JavaScript SDK now supports Samsung Browser, the third most popular mobile internet browser globally with over 1 billion installs. This adds official support for millions of Android users on Samsung Galaxy devices who use Samsung Browser as their default browser and expands the reach of Twilio Video. To use Twilio Video with Samsung Browser, upgrade your application to the latest version of the Video JavaScript SDK. See the JavaScript SDK changelog for additional details and review the supported browsers documentation for the full browser compatibility matrix. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-001",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 29, 2026",
+      "published_at": "2026-04-29",
+      "change_title": "Resume Conversation widget now available in Studio",
+      "change_body": "Twilio Studio logo Apr 29, 2026 Studio Resume Conversation widget now available in Studio Studio now includes the Resume Conversation widget, which allows outbound Studio flows to connect to an existing Twilio Conversation. This widget fetches an existing Conversation, lists its participants, and configures Studio to continue the flow when inbound messages are received. Note that this widget is designed for REST API triggered flows. Only one Conversation can exist per execution. For more information, see our Resume Conversation widget docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-002",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 23, 2026",
+      "published_at": "2026-04-23",
+      "change_title": "Elastic SIP Trunking - Pass on 603+ Reason Header Information",
+      "change_body": "Twilio Elastic SIP Trunking logo Apr 23, 2026 GA Elastic SIP trunking Elastic SIP Trunking - Pass on 603+ Reason Header Information Starting 23rd April 2026, Twilio will start passing on the \u201cReason\u201d header for Elastic SIP Trunking outbound calls (Trunking Termination calls) that are rejected by Carriers based on  Network Analytics with a SIP error response 603 Network Blocked. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-003",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 21, 2026",
+      "published_at": "2026-04-21",
+      "change_title": "Flex UI 2.17.0 is now available",
+      "change_body": "Twilio Flex logo Apr 21, 2026 Flex Flex UI 2.17.0 is now available We\u2019re excited to announce that Flex UI 2.17.0 is now available. This release includes a number of enhancements and bug fixes. For complete details, see the Flex UI release notes for 2.17.0 . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-004",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 21, 2026",
+      "published_at": "2026-04-21",
+      "change_title": "Intelligent Alerts for Twilio Messaging is now Generally Available",
+      "change_body": "Twilio Messaging logo Apr 21, 2026 Messaging GA Programmable Messaging API Intelligent Alerts for Twilio Messaging is now Generally Available Intelligent Alerts is now GA for all Twilio Messaging customers sending SMS traffic. It uses anomaly detection to automatically monitor your messaging traffic for unusual spikes in selected error codes, helping you identify potential delivery issues faster. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-005",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 21, 2026",
+      "published_at": "2026-04-21",
+      "change_title": "Twilio Java Helper Library Major Version Release 12.x.x",
+      "change_body": "Twilio logo Apr 21, 2026 Developer Insights Twilio Java Helper Library Major Version Release 12.x.x We released a new major version of the Twilio Java Helper Library on April 21, 2026. This release adds JDK 21 build and test support, bringing official compatibility with the latest Java LTS runtime. The library continues to support Java 8 and above; no runtime upgrade is required. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-006",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 20, 2026",
+      "published_at": "2026-04-20",
+      "change_title": "Twilio Node Helper Library Major Version Release 6.x.x",
+      "change_body": "Twilio logo Apr 20, 2026 Developer Insights Twilio Node Helper Library Major Version Release 6.x.x We're releasing a new major version of the Twilio Node Helper Library. To keep our customers' integrations secure, we're dropping support for Node.js versions 14 through 19, all of which have reached end of life and no longer receive security updates from the Node.js foundation. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-007",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 13, 2026",
+      "published_at": "2026-04-13",
+      "change_title": "Transit CallerID Sunset: Migrate to Verified CallerID or Immutable Call Forwarding Before May 31, 2026",
+      "change_body": "Twilio Elastic SIP Trunking logo Apr 13, 2026 Elastic SIP trunking Transit CallerID Sunset: Migrate to Verified CallerID or Immutable Call Forwarding Before May 31, 2026 Starting May 31, 2026, Twilio will begin sunsetting the Transit CallerID feature. Customers currently using Transit CallerID to present a different phone number than the one they're calling from will need to migrate to an alternative before this date. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-008",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "TCPA Known Litigators Check is now available in Compliance Toolkit",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Beta Messaging TCPA Known Litigators Check is now available in Compliance Toolkit The TCPA Known Litigators Check is now available within Compliance Toolkit to help safeguard your messaging by\u00a0identifying and blocking messages to phone numbers believed to be associated with individuals or entities with a history of filing TCPA-related legal actions. This safeguard intelligently filters non-essential communications, such as marketing/promotional messages to phone numbers associated with known litigators, while allowing essential traffic, like transactional alerts, otp, and customer support messages, to reach the recipient. When a message is blocked by this feature, Twilio will return Error Code 30640 . Learn more about this feature and how to enable it in our documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-009",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "Consent Management API is in Public Beta",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Beta Messaging Consent Management API is in Public Beta Consent Management API is now available globally in Public Beta, allowing you to programmatically sync, store, update, and manage end-user consent preferences across RCS, SMS, and MMS channels. This API acts as a centralized source of truth for managing consent preferences, enabling you to seamlessly integrate consent data from external systems like CRMs or web forms directly into Twilio. Note that consent states updated via this API for a given Messaging Service are automatically enforced across all three unified channels (RCS/SMS/MMS) to ensure compliance, without requiring any code changes. Learn more about this feature and how to enable it in our documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-010",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "Specify your SMS fallback sender when sending RCS messages",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Messaging Programmable Messaging API Rich Communication Services Specify your SMS fallback sender when sending RCS messages You can now specify the SMS or MMS sender Twilio uses when an RCS message fails to deliver using the new \"FallbackFrom\" parameter in your /Messages API request. The FallbackFrom sender must be in the same account SID, but does not need to be in your Messaging Service's sender pool. This can be useful if you need fallback messages to come from a specific number, instead of relying on Twilio's automatic selection. You can also use this to send from one RCS sender representing your brand, with different fallback numbers per department, store, or representative. For more information, please see our docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-011",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "Country Code Geomatch now supports RCS (Beta)",
+      "change_body": "Twilio Programmable Messaging logo Apr 09, 2026 Programmable Messaging API Rich Communication Services Messaging Beta Country Code Geomatch now supports RCS (Beta) The Country Code Geomatch feature within Messaging Services now supports RCS in a public beta. If you have distinct RCS senders approved per country, you can add each of them to the sender pool of a single Messaging Service. When you send from that Messaging Service, Twilio will select the RCS sender that matches the country of your recipient\u2019s phone number. Previously, each Messaging Service supported only one RCS sender, which meant customers sending to recipients in multiple countries had to maintain separate Messaging Services and build their own routing logic. RCS Geomatch removes that requirement. For more information, see the Messaging Services\u2019 docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-012",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "ConversationRelay Payment Card Industry (PCI) Compliance",
+      "change_body": "Twilio Conversations logo Apr 09, 2026 GA ConversationRelay Voice API ConversationRelay Payment Card Industry (PCI) Compliance Twilio ConversationRelay now supports Payment Card Industry (PCI) compliant Voice workflows when configured with PCI-compliant TTS (text-to-speech) and STT (speech-to-text) providers. Please refer to Twilio's Responsibility Matrix to see a list of PCI-compliant TTS/STT vendors and for further information. To learn more about ConversationRelay please see the docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-013",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "AT&T phone numbers can now be added as RCS test devices",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Messaging Programmable Messaging API Rich Communication Services AT&T phone numbers can now be added as RCS test devices Twilio Programmable Messaging now supports adding AT&T test numbers to your RCS sender. You can now prototype and test your RCS sender on all major US carriers. Once you\u2019re ready to use RCS for production traffic, submit your RCS compliance information and our operations team will guide you through the carrier approval process Go to Console to get started now. For more information, see our docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-014",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 06, 2026",
+      "published_at": "2026-04-06",
+      "change_title": "OAuth for Twilio APIs is now in GA",
+      "change_body": "Twilio logo Apr 06, 2026 Twilio Platform GA OAuth for Twilio APIs is now in GA Twilio Communications APIs now support OAuth 2.0. Upgrading to OAuth 2.0 makes your applications more secure than using traditional API keys or Auth tokens. Here is why: Short-lived tokens: OAuth 2.0 generates short-lived access tokens instead of static, long-lasting credentials. Scoped access: Each token only works with the specific APIs it was issued for, so a compromised token doesn't expose everything. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-015",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 06, 2026",
+      "published_at": "2026-04-06",
+      "change_title": "A2P 10DLC campaign registration will require privacy policy and terms & conditions URLs starting June 30, 2026",
+      "change_body": "Twilio logo Apr 06, 2026 Industry Insights A2P 10DLC campaign registration will require privacy policy and terms & conditions URLs starting June 30, 2026 Starting June 30, 2026, PrivacyPolicyUrl and TermsAndConditionsUrl will be required fields when registering a new A2P 10DLC campaign via the Twilio Messaging REST API. Campaign creation requests that don\u2019t include both fields will be rejected during campaign review. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-016",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 05, 2026",
+      "published_at": "2026-04-05",
+      "change_title": "Branded Calling Insights: Canada, United Kingdom, & Germany",
+      "change_body": "Twilio Programmable Voice logo Apr 05, 2026 Beta Voice API Branded Calling Insights: Canada, United Kingdom, & Germany Branded Calling Insights for Canada, the United Kingdom, and Germany are now live in the US1 region. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-017",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 01, 2026",
+      "published_at": "2026-04-01",
+      "change_title": "Verify Events: Message Status Event Stream V2 released with new Tags parameter",
+      "change_body": "Twilio Verify logo Apr 01, 2026 Verify Event Streams Verify Events: Message Status Event Stream V2 released with new Tags parameter V2 of Verify Message Status events is now available. This version adds a \"tags\" parameter to the event stream. By including key-value pairs in your Start New Verification request, you can now pass custom metadata through to your stream for better tracking. Check out the Message Status Stream guide to get started. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-018",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 01, 2026",
+      "published_at": "2026-04-01",
+      "change_title": "Verify Events: Verification Stream (all versions) will no longer provide updated message delivery status or error code information",
+      "change_body": "Twilio Verify logo Apr 01, 2026 Verify Event Streams Verify Events: Verification Stream (all versions) will no longer provide updated message delivery status or error code information New customers subscribing to the Verification Event stream will no longer provide updates on the delivery_status for each send_code_attempt and its value will be set to a static status of SENT. The error_code attribute will also be removed from each attempt. To obtain updates on message delivery status, new subscribers should now use the new Message Status Event Stream. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-019",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 01, 2026",
+      "published_at": "2026-04-01",
+      "change_title": "Verify Events: Verification Event Stream V3 released with new Tags parameter",
+      "change_body": "Twilio Verify logo Apr 01, 2026 Verify Event Streams Verify Events: Verification Event Stream V3 released with new Tags parameter Verify Event's Verification stream has a new version 3 that includes a new \"tags\" parameter in each attempt. This set of custom tags will appear in the event stream when you include a key value pair in the tags parameter of the Start New Verification request. To learn more, please visit our Verification Status Stream guide . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-020",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 31, 2026",
+      "published_at": "2026-03-31",
+      "change_title": "Twilio integration with Salesforce Service Cloud Voice is live on AppExchange",
+      "change_body": "Twilio logo Mar 31, 2026 Twilio integration with Salesforce Service Cloud Voice is live on AppExchange We\u2019re excited to announce that Twilio\u2019s integration with Salesforce Service Cloud Voice is GA and listed on the AppExchange . This release comes with the following enhancements: External Call Transfers: Agents can now transfer calls to external phone numbers. Supervisor Barge & Listen: Supervisors can now monitor live calls and \u201cbarge in\u201d to assist agents during critical customer interactions. Toggle Real-Time Transcription: Administrators can enable or disable real-time transcription based on specific privacy requirements or workflow preferences. To learn more about setup, please see the setup guide . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-021",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 31, 2026",
+      "published_at": "2026-03-31",
+      "change_title": "Voice Insights: Trust & Engagement Insights and Reports API (GA)",
+      "change_body": "Twilio Programmable Voice logo Mar 31, 2026 GA Voice API Voice Insights: Trust & Engagement Insights and Reports API (GA) Voice Insights Trust & Engagement Insights and its companion Reports API are now Generally Available. This combined release provides a comprehensive solution for managing outbound calling health and campaign ROI. Trust & Engagement Insights offers a specialized Twilio Console dashboard to detect behaviors triggering spam labeling, identify blocked calls, and optimize dialing windows with a best-time-to-call heatmap. Users can quantify campaign effectiveness through a visual engagement funnel and measure the ROI of trust investments like Branded Calls . The Reports API serves as a zero-infrastructure companion, allowing you to programmatically retrieve these same aggregated metrics\u2014per account or per phone number\u2014with a single call. By outsourcing data processing to Twilio, you can accelerate decision-making and reduce operational costs by up to 90%. Key Benefits: Holistic Health: Monitor Trust & Engagement scores to proactively mitigate spam labeling and blocks. Performance Optimization: Use heatmaps and human-answer rates to refine dialing strategies. Programmatic Access: Use the Reports API to build custom dashboards or integrate metrics into your own internal tools. ROI Attribution: Compare branded vs. unbranded call performance to justify trust product investments. These features are available exclusively as part of Voice Insights Advanced Features . Learn more in our Trust & Engagement Insights and the Reports API documentation. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-022",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 29, 2026",
+      "published_at": "2026-03-29",
+      "change_title": "Twilio SCIM API",
+      "change_body": "Twilio logo Mar 29, 2026 Twilio Platform GA Twilio SCIM API Twilio SCIM API is now Generally Available (GA). You can now automate user provisioning and deprovisioning directly from your Identity Provider (IdP), keeping Twilio access in sync as your team grows and changes. Connect your IdP to Twilio using the SCIM 2.0 standard by creating an OAuth application in the Twilio Admin Center . Use the access token to manage users via the SCIM API endpoints\u2014create new Twilio users, update user details, and deactivate access automatically. Create a new OAuth application using the authorization code grant type with the required SCIM scopes. Use the access token to manage users via the SCIM API endpoints \u2014create Twilio users, update user details, and deactivate access automatically Okta is supported out of the box; Azure AD and Google Workspace require custom setup. To learn more about the SCIM API, please check our docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-023",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Add a Flex Instance to existing Twilio account or subaccount",
+      "change_body": "Twilio Flex logo Mar 26, 2026 GA Flex Add a Flex Instance to existing Twilio account or subaccount We are excited to announce that Flex instances can now be added to any existing Twilio account or subaccount.\u00a0Key features include: Reuse existing resources: You can now add Flex to any existing (non-Flex) Twilio account. This allows you to leverage existing phone numbers and Studio flows without the need for time-consuming resource migrations. Subaccount support: Flex instances can now be deployed within Twilio subaccounts. This is ideal for managing distinct Flex environments for: Regional or departmental deployments: Separate instances for different countries or regions or departments like sales or support. SDLC environments: Clear separation between Dev, Staging and Production. Tenant isolation:\u00a0ISVs can provide strict data and configuration isolation for end-customers within a multi-tenant architecture. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-024",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Flex SDK is GA",
+      "change_body": "Twilio Flex logo Mar 26, 2026 GA Flex Flex SDK is GA We are thrilled to announce that the Flex SDK has officially moved to GA. The Flex SDK enables embedding Twilio Flex contact center capabilities into any web application. This release includes: The SDK is now significantly more lightweight. This version requires a minimum Node.js version 20. Bug fixes and enhancements. For details, see the Flex SDK docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-025",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Configure Part of Audience to import audience conditions in Segment",
+      "change_body": "Twilio logo Mar 26, 2026 Segment Configure Part of Audience to import audience conditions in Segment In Segment, when building an audience based on audience membership, you can use existing audiences as criteria for creating new audiences. You can include or exclude profiles based on their membership in other audiences, allowing you to generate more specific audience segments. You can configure your conditions with: Import audience conditions: This copies the conditions from the referenced audience and generates a combined SQL query. The audience runs independently, even if you disable the original audience or update it later. Use this option when you need the freshest compute result, since this eliminates the Profile Sync delay (about 1 hour). Use audience membership traits: This references the original audience membership traits, so it may take extra time to update if that audience needs to recompute. Use this option if the base audience membership doesn\u2019t need to be recomputed every time, in order to save on compute costs. To learn more, see our Linked Audiences docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-026",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Detect entity context changes with data freshness for Linked Audiences in Segment",
+      "change_body": "Twilio logo Mar 26, 2026 Segment Detect entity context changes with data freshness for Linked Audiences in Segment In Segment, Linked Audiences now supports data freshness detection for Identify events. When you configure an activation with the new \"Profile enters or exits audience or entity values changed\" trigger, Segment detects changes to entity context data between runs and emits an Identify event for affected profiles \u2014 even if their audience membership hasn't changed. This keeps enrichment values up to date in Braze, Customer.io, and AWS S3, making it easier to power time-sensitive journeys like past-due reminders, onboarding sequences, and abandoned cart campaigns. To learn more, see our Linked Audiences docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-027",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Create entity-based Linked Audiences in Segment",
+      "change_body": "Twilio logo Mar 26, 2026 Segment Create entity-based Linked Audiences in Segment In Segment, you can now choose to build entity-based Linked Audiences, explicitly scoped to entities such as accounts, businesses, or households. Once users select the activation target upfront, the builder dynamically adapts, ensuring conditions, operators, and validations match user expectations for that specific entity. When you preview your Linked Audience, you'll see the count of audience members who meet the criteria and a sample of matching entities. To learn more, see our Linked Audiences docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-028",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 25, 2026",
+      "published_at": "2026-03-25",
+      "change_title": "RCS support now available in Studio",
+      "change_body": "Twilio Studio logo Mar 25, 2026 Studio RCS support now available in Studio Twilio Studio now natively supports RCS (rich communication services) for both outbound and incoming message flows. This means you can now build and automate rich, branded, and interactive messaging experiences directly within Studio, leveraging all the benefits of RCS\u2014such as rich media, card crousels, and webviews\u2014without the need for workarounds or custom integrations. For configuration details and best practices, see our documentation: Get started with RCS messaging Use RCS messaging with Studio Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-029",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 19, 2026",
+      "published_at": "2026-03-19",
+      "change_title": "Start Conversation widget now available in Studio",
+      "change_body": "Twilio Studio logo Mar 19, 2026 Studio Start Conversation widget now available in Studio Studio now includes the Start Conversation widget, which enables Studio flows to initiate a two-way Twilio Conversation without requiring custom code or direct API calls. This widget creates a Conversation with a single participant and configures Studio to continue the flow when inbound messages are received. Note that this widget is only for outbound/REST API triggered flows. Inbound flows already support Twilio Conversations without the Start Conversation widget. For more information, see our Start Conversation widget docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-030",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 17, 2026",
+      "published_at": "2026-03-17",
+      "change_title": "Increased MMS rate limits for A2P 10DLC Phone Numbers in the U.S. starting March 18, 2026",
+      "change_body": "Twilio Messaging logo Mar 17, 2026 Messaging Developer Insights Increased MMS rate limits for A2P 10DLC Phone Numbers in the U.S. starting March 18, 2026 Starting March 18, 2026, MMS rate limits for Application-to-Person (A2P) U.S. 10-digit long code (10DLC) numbers are determined by Brand Trust Score and Campaign use case, replacing the previous fixed account-level cap of 1 message per second (MPS). Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-031",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 15, 2026",
+      "published_at": "2026-03-15",
+      "change_title": "Twilio Now Supports Unified Opt-Outs across RCS, SMS, and MMS channels",
+      "change_body": "Twilio Messaging logo Mar 15, 2026 Messaging GA Twilio Now Supports Unified Opt-Outs across RCS, SMS, and MMS channels Twilio Programmable Messaging automatically unifies opt-out management across RCS, SMS, and MMS channels. When an end-user replies with any opt-out keywords (such as STOP, CANCEL, or UNSUBSCRIBE etc) to an RCS message, Twilio automatically enforces that opt-out for all future SMS or MMS messages sent from that same Sender or Messaging Service. Conversely, opt outs on SMS or MMS will automatically block future RCS messages. Any attempt to message an opted-out user across these unified channels will now fail and return Error 21610 . This cross-channel compliance is active by default to protect your sender reputation, prevent accidental messaging on fallback channels, and requires no code changes to implement. For more information, read our documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-032",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 09, 2026",
+      "published_at": "2026-03-09",
+      "change_title": "SFMC Extension Async Action",
+      "change_body": "Twilio logo Mar 09, 2026 SFMC Extension Async Action This new action supports async batch for SFMC destination extensions (Without observability) Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-033",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 06, 2026",
+      "published_at": "2026-03-06",
+      "change_title": "ConversationRelay widget is now available in Studio",
+      "change_body": "Twilio Studio logo Mar 06, 2026 Studio ConversationRelay widget is now available in Studio Studio now includes a ConversationRelay widget that allows you to connect live voice calls directly to a WebSocket server (that you provide) using Twilio ConversationRelay. This widget: Exposes ConversationRelay configuration options Supports custom parameters and voice controls Provides Success and Failed transitions for orchestrating session outcomes within Studio flows For more information, see our ConversationRelay widget docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-034",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 06, 2026",
+      "published_at": "2026-03-06",
+      "change_title": "More actionable error codes for A2P 10DLC Campaign registrations",
+      "change_body": "Twilio Messaging logo Mar 06, 2026 Messaging More actionable error codes for A2P 10DLC Campaign registrations Starting March 23, 2026 , we\u2019ll begin rolling out more specific and detailed error codes for US A2P 10DLC Campaign registrations . These new codes are designed to give you clearer, more actionable feedback when a campaign is rejected or requires an edit - helping you resolve compliance issues faster and get your messaging live. The existing error codes will still be supported, but these new granular codes provide the specific context needed for rapid troubleshooting. What\u2019s changing? Currently, A2P 10DLC rejection messages can sometimes be broad, making it difficult to identify the exact compliance blocker. With this update, you\u2019ll see granular error codes that pinpoint the specific reason. These new codes will appear in: API Responses Event Streams Twilio Console (Campaign Details Page) What this means for you If you have built custom logic or processes to handle A2P 10DLC registration errors, we recommend reviewing your error mapping. Updating your tools to reflect these new, specific codes will allow your end-customers and operations teams to respond to rejections with much higher precision. For a full list of the new codes and their meanings, please refer to the Support Article on Campaign Rejections . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-035",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 04, 2026",
+      "published_at": "2026-03-04",
+      "change_title": "Twilio end-user certificates for all REST API endpoints will be rotated on April 8, 2026",
+      "change_body": "Twilio logo Mar 04, 2026 Developer Insights Twilio end-user certificates for all REST API endpoints will be rotated on April 8, 2026 Security and reliability go hand in hand, and we want to make sure your applications keep running smoothly while we work in the background to keep things safe. That\u2019s why on April 8, 2026, the end-user certificate for all Twilio REST API endpoints will be rotated. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-036",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 03, 2026",
+      "published_at": "2026-03-03",
+      "change_title": "Upcoming cipher suite list update for all Twilio REST API endpoints on June 3, 2026",
+      "change_body": "Twilio logo Mar 03, 2026 Twilio Platform Upcoming cipher suite list update for all Twilio REST API endpoints on June 3, 2026 Security standards are always evolving, and we want to ensure your Twilio applications are using the strongest protection available. We're extending the deadline for these changes and customers now have until June 3, 2026, to update their setups with the ciphers listed below. We\u2019ll continue accepting legacy cipher traffic during that window so customer applications keep running without interruption. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-037",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 27, 2026",
+      "published_at": "2026-02-27",
+      "change_title": "Verify Events: Message Status Event Types Pilot",
+      "change_body": "Twilio Verify logo Feb 27, 2026 Verify Event Streams Verify Events: Message Status Event Types Pilot Verify Events now supports message status events in real time, providing information on the message status of verifications. Available message status events include DELIVERED, UNDELIVERED, SENT, READ and FAILED statuses. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-038",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 26, 2026",
+      "published_at": "2026-02-26",
+      "change_title": "Introducing RCS Messaging to Canada",
+      "change_body": "Twilio Messaging logo Feb 26, 2026 Messaging Programmable Messaging API Introducing RCS Messaging to Canada Twilio Programmable Messaging now supports RCS messaging to Canadian phone numbers. You can now request RCS Sender approval on available Canadian carriers. To start sending branded RCS messages using Twilio Programmable Messaging, go to the Twilio Console to create, test and submit an RCS Sender. Note that while all brands can submit RCS Senders for carrier approval, Twilio cannot provide an SLA or guarantee Sender approval by carriers. For more information, see our RCS documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-039",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 24, 2026",
+      "published_at": "2026-02-24",
+      "change_title": "Opt in to a faster, refreshed Studio canvas experience (beta)",
+      "change_body": "Twilio Studio logo Feb 24, 2026 Studio Opt in to a faster, refreshed Studio canvas experience (beta) We\u2019re introducing a refreshed, easier-to-use Studio canvas in public beta. This update offers a snappier building experience and an updated design with zero impact on your existing flow logic. What\u2019s new High-performance interactions: The new canvas is built for speed, delivering smooth panning, zooming, and dragging especially for workflows with hundreds of widgets. Modernized look and feel: We've overhauled the visual interface to align with modern Twilio UX standards, featuring updated node styling, improved spacing, and cleaner typography. Safe, side-by-side testing: Explore the new UI with total confidence. This update maintains full feature parity with the classic canvas, ensuring your widgets and flow logic work exactly as they did before. How to opt in Ready to try it out? You\u2019ll find a banner at the top of your Studio page with an option to Try Studio\u2019s new canvas. Turning on this option enables the new canvas experience just for you, without affecting the view for the rest of your team. If you need to switch back at any time, turn off the new canvas option at the top of the page to return to the classic canvas. Feedback We want to hear from you! Please help us shape the future of Studio by sharing your thoughts about the updated Studio canvas . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-040",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 24, 2026",
+      "published_at": "2026-02-24",
+      "change_title": "New Guided Compliance Registration Experience for RCS Business Messaging",
+      "change_body": "Twilio RCS Messaging Feb 24, 2026 Rich Communication Services Developer Insights New Guided Compliance Registration Experience for RCS Business Messaging RCS Business Messaging now has a redesigned end-to-end compliance registration flow. The new console experience collects all Google and U.S. carrier requirements in one guided session, shows country-level pricing, gives customers visibility into the status of their submission, and accelerates approvals through automated carrier and verification integrations. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-041",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 19, 2026",
+      "published_at": "2026-02-19",
+      "change_title": "Twilio Functions: Node.js v22 becomes the default runtime on June 11, 2026",
+      "change_body": "Twilio Developer Center logo Feb 19, 2026 Serverless Developer Insights Twilio Functions: Node.js v22 becomes the default runtime on June 11, 2026 Starting June 11, 2026, Node.js v20 support in Twilio Functions will end. Any new Functions that you create or deploy after that date will default to Node.js v22. Existing Functions will keep running on Node.js v20, and will only move to v22 when you choose to redeploy them. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-042",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 19, 2026",
+      "published_at": "2026-02-19",
+      "change_title": "Changes to Public Certificate Authority EKU for SIP over TLS",
+      "change_body": "Twilio Elastic SIP Trunking logo Feb 19, 2026 Developer Insights Elastic SIP trunking Changes to Public Certificate Authority EKU for SIP over TLS Starting May 1, 2026, Twilio\u2019s public Certificate Authority will no longer include the Client Authentication Extended Key Usage (EKU) extension in the security certificates they issue. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-043",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 18, 2026",
+      "published_at": "2026-02-18",
+      "change_title": "Flex UI 2.16.0 is now available",
+      "change_body": "Twilio Flex logo Feb 18, 2026 Flex Flex UI 2.16.0 is now available We\u2019re pleased to announce that Flex UI 2.16.0 is now available. This release includes a number of bug fixes. For complete details, see the Flex UI release notes for 2.16.0 . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-044",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 18, 2026",
+      "published_at": "2026-02-18",
+      "change_title": "[U.S. A2P 10DLC] Campaign Registration - Privacy Policy & Terms & Conditions URL Fields Now Available",
+      "change_body": "Twilio Messaging logo Feb 18, 2026 Messaging [U.S. A2P 10DLC] Campaign Registration - Privacy Policy & Terms & Conditions URL Fields Now Available To support compliance and improve campaign approval rates, Twilio is introducing new fields during U.S. A2P 10DLC Campaign registration. What\u2019s Changing? When registering a Campaign, you must now provide: Privacy Policy URL\u00a0\u2013 A valid, publicly accessible link to your privacy policy Terms & Conditions URL\u00a0\u2013 A valid, publicly accessible link to your service terms. These are now dedicated fields in the registration flow. Console Updates In the Twilio Console, you\u2019ll see new fields in the Campaign registration form where you can enter your Privacy Policy and Terms & Conditions URLs directly. API Updates For programmatic registrations, these fields are now supported: Setup:\u00a0Values can be passed during the Campaign create request. Providing the specific request header during the Campaign create call will return these fields in the API response. Recommendation:\u00a0While the API currently allows flexibility, we highly recommend including these links in all new registration requests to avoid potential vetting failures. Why This Matters Previously, this information was required and\u00a0 requested within the Message Flow description. Providing dedicated, direct links ensures your Campaigns get approved faster and reduce the risk of rejection. To learn more about U.S. A2P 10DLC registration, please review our documentation and Support article on Campaign approval requirements . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-045",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 18, 2026",
+      "published_at": "2026-02-18",
+      "change_title": "WhatsApp usernames: New Business Scoped User ID (BSUID) field required starting June 2026",
+      "change_body": "Twilio WhatsApp Business API logo Feb 18, 2026 Developer Insights WhatsApp Business API WhatsApp usernames: New Business Scoped User ID (BSUID) field required starting June 2026 Starting in June 2026, WhatsApp will start rolling out usernames, an optional feature that allows users to hide their phone numbers when messaging or calling businesses. When a user adopts a username, their phone number may no longer appear in webhook payloads. Instead, a Business Scoped User ID (BSUID) will be provided in the to and from field, as well as the new\u00a0ExternalUserId\u00a0field. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-046",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 17, 2026",
+      "published_at": "2026-02-17",
+      "change_title": "Business Registration Numbers Required for Toll-Free Messaging Traffic",
+      "change_body": "Twilio Messaging logo Feb 17, 2026 Messaging Business Registration Numbers Required for Toll-Free Messaging Traffic To improve message reliability and security, we are updating the Toll-Free Verification process to require business registration numbers. Starting February 17, 2026 , a business registration number for all business types expect sole proprietorships will be required for all new Toll-Free submissions. These fields are available now in Console and API. To learn more about\u00a0\u00a0business registration number requirements check out our Toll-Free Verification API Docs and Support Article . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-047",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 13, 2026",
+      "published_at": "2026-02-13",
+      "change_title": "Campaign Verify Token Requirement for Toll-Free Messaging Political Traffic",
+      "change_body": "Twilio Messaging logo Feb 13, 2026 Messaging Campaign Verify Token Requirement for Toll-Free Messaging Political Traffic To maintain compliance with industry standards for platform integrity, all 527 organizations using toll-free numbers for political messaging must now provide a Campaign Verify (CV) Auth Token. February 17, 2026 - All new political Toll-free verifications from 527 organizations require a valid CV\u00a0Auth Token to register and a CV\u00a0Auth Token needs to be added to existing verifications. January 7, 2026 -\u00a0Support for CV Auth Tokens launched in Twilio Console and API To learn more about Campaign Verify Token requirements check out our Toll-Free Verification API Docs and the Campaign Verify FAQ Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-048",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 09, 2026",
+      "published_at": "2026-02-09",
+      "change_title": "Twilio REST API certificates moving to AWS Certificate Manager (ACM) starting January 26, 2027",
+      "change_body": "Twilio logo Feb 09, 2026 Twilio Platform Industry Insights Twilio REST API certificates moving to AWS Certificate Manager (ACM) starting January 26, 2027 We're transitioning TLS certificate management for Twilio's classic HTTP REST APIs from manually managed DigiCert certificates to AWS Certificate Manager (ACM). This change prepares Twilio for industry-wide changes that will reduce maximum certificate lifespans to 47 days by 2029. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-049",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 04, 2026",
+      "published_at": "2026-02-04",
+      "change_title": "Deprecation of legacy Twilio API domain patterns",
+      "change_body": "Twilio logo Feb 04, 2026 Twilio Platform Developer Insights Deprecation of legacy Twilio API domain patterns Starting April 28, 2026, we\u2019re deprecating these region-specific API domain patterns: api.ie1.twilio.com api.au1.twilio.com api.br1.twilio.com api.de1.twilio.com api.jp1.twilio.com api.sg1.twilio.com api.us2.twilio.com Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-050",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 30, 2026",
+      "published_at": "2026-01-30",
+      "change_title": "Verification Attempt DLR Event Types to be Restricted",
+      "change_body": "Twilio Verify logo Jan 30, 2026 Verify Event Streams Verification Attempt DLR Event Types to be Restricted The Event Types will be\u00a0restricted\u00a0after 30 January 2026 at 22:00 UTC. Learn more about using restricted Event Types in Restricted Event Types . If you delete any of your existing subscriptions or remove one of the restricted Event Types, you will not be able to create a new subscription or add the restricted Event Types back. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-051",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 28, 2026",
+      "published_at": "2026-01-28",
+      "change_title": "Word Timings and Multi-language Detection for Twilio Real-Time Transcriptions now Generally Available",
+      "change_body": "Twilio Programmable Voice logo Jan 28, 2026 GA Voice API Word Timings and Multi-language Detection for Twilio Real-Time Transcriptions now Generally Available TL;DR: Twilio Real-Time Transcriptions now supportsindividual word timings, and Deepgram\u2019s Nova-3 Multi-language speech model,\u00a0 for use with either Webhook-delievered speech results, or with Persisted Transcript Resources and Twilio Conversational Intelligence . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-052",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 27, 2026",
+      "published_at": "2026-01-27",
+      "change_title": "Private Beta \u2013 Non US Branded Calling",
+      "change_body": "Twilio Programmable Voice logo Jan 27, 2026 Beta Voice API Private Beta \u2013 Non US Branded Calling Twilio Expands Branded Calling Globally! Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-053",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 22, 2026",
+      "published_at": "2026-01-22",
+      "change_title": "HTTPS required for Twilio Functions and Assets webhooks starting September 24, 2026",
+      "change_body": "Twilio Developer Center logo Jan 22, 2026 Developer Insights Serverless HTTPS required for Twilio Functions and Assets webhooks starting September 24, 2026 Starting September 24, 2026, we're requiring HTTPS for all traffic to Functions and Assets, which means customers need to update any webhook or callback subscriptions for these URLs to use https:// instead of http://. After September 24, 2026, any HTTP requests will receive a 301 redirect response and disrupt customers\u2019 Functions. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-054",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 21, 2026",
+      "published_at": "2026-01-21",
+      "change_title": "Segment Functions: Node.js v22 becomes the default runtime on January 31, 2026",
+      "change_body": "Twilio Segment logo Jan 21, 2026 Segment Segment Functions: Node.js v22 becomes the default runtime on January 31, 2026 Starting January 31, 2026, any new function customers create will default to Node.js v22. Existing functions will keep running on Node.js v18, and they'll only move to v22 when customers choose to redeploy them. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-055",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 20, 2026",
+      "published_at": "2026-01-20",
+      "change_title": "Resolved: Subaccount inheritance for Voice Insights Advanced Features",
+      "change_body": "Twilio Programmable Voice logo Jan 20, 2026 Voice API Resolved: Subaccount inheritance for Voice Insights Advanced Features We fixed an issue where newly created subaccounts didn\u2019t inherit Voice Insights Advanced Features even though it was enabled on the parent account. If you created subaccounts between September 1, 2025 and January 9, 2026 and relied on automatic inheritance of Advanced Features, you can enable those subaccounts in the Subaccounts tab of Voice Insights Settings or via the Voice Insights Settings API . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-056",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 20, 2026",
+      "published_at": "2026-01-20",
+      "change_title": "Profile Identifier Deletion is now in Public Beta",
+      "change_body": "Jan 20, 2026 Beta Unify Profile Identifier Deletion is now in Public Beta We're excited to announce that Profile Identifier Deletion is available in Public Beta. Until now, profiles in a Unify namespace have been immutable.\u00a0Profile data flowed in through live events, Unify created profiles, and there was no way to directly modify an existing profile. The only option was to delete the entire profile - there was no way to remove or correct a specific identifier such as an email or phone number. We\u2019re changing that. Profile Identifier Deletion is the first feature in a new set of capabilities that make profiles editable. With this administrative API, you can now delete individual identifiers (like an incorrect email, phone number, or UserID) from a Unify profile without removing the entire record. These delete calls can be triggered manually or programmatically using APIs to administer and manage profiles. They are not live events and do not originate from user behavior on websites, apps, or servers. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-057",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 15, 2026",
+      "published_at": "2026-01-15",
+      "change_title": "Braze Cloud Mode: Ecommerce Events Support",
+      "change_body": "Twilio Segment logo Jan 15, 2026 Storage Destinations GA Braze Segment Braze Cloud Mode: Ecommerce Events Support Customers using the Braze Cloud Mode destination will gain access to Ecommerce Recommended Events through this major upgrade. We are adding two new actions to the Braze cloud mode destination to support new E-commerce Recommended Events in this integration: Ecommerce Event (multi product) Ecommerce Event (single product) Supporting these events provide a more robust and structured approach to tracking e-commerce interactions, purchases, and customer behavior in Braze.Note-\u00a0The Braze Cloud Mode destination is already in GA, but the new ecommerce actions and presets are labelled with (beta). Link to API Documentation, here Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-058",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 07, 2026",
+      "published_at": "2026-01-07",
+      "change_title": "Client Call Notification Webhook is now GA",
+      "change_body": "Twilio Programmable Voice logo Jan 07, 2026 GA Voice API Client Call Notification Webhook is now GA Now mobile developers can take complete control of how incoming call notifications are delivered to mobile clients using the Twilio Voice SDK. With the Client Call Notification Webhook, your application can receive notifications via a webhook so you can deliver them to your client users on your preferred channels without Twilio in the middle. And for ISVs who manage subaccounts for their customers, this option also eliminates the need to upload and maintain push notification credentials for each subaccount. In all, Client Call Notification Webhook provides End-to-end control of binding management and notification delivery Choice of notification channels and configuration options Simplified troubleshooting of notification delivery issues No need to upload and maintain credentials with Twilio Check out the documentation for full details! Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-059",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Dec 16, 2025",
+      "published_at": "2025-12-16",
+      "change_title": "Studio now supports flow searching",
+      "change_body": "Twilio Studio logo Dec 16, 2025 Studio GA Studio now supports flow searching You can now search for Studio flows by friendly name when selecting a flow from a menu. Search results are limited to the most recent 1,000 Studio flows within a flow menu. The Studio Flows page now supports searching using a friendly name within the current page of flows. The default page size has been increased to 1,000 flows. Learn more",
+      "change_type_raw": null
+    }
+  ],
+  "recent_entries": [
+    {
+      "entry_id": "twilio-000",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 29, 2026",
+      "published_at": "2026-04-29",
+      "change_title": "Twilio Video now supports the Samsung Internet Browser",
+      "change_body": "Twilio Video logo Apr 29, 2026 GA Video API Twilio Video now supports the Samsung Internet Browser The Twilio Video JavaScript SDK now supports Samsung Browser, the third most popular mobile internet browser globally with over 1 billion installs. This adds official support for millions of Android users on Samsung Galaxy devices who use Samsung Browser as their default browser and expands the reach of Twilio Video. To use Twilio Video with Samsung Browser, upgrade your application to the latest version of the Video JavaScript SDK. See the JavaScript SDK changelog for additional details and review the supported browsers documentation for the full browser compatibility matrix. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-001",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 29, 2026",
+      "published_at": "2026-04-29",
+      "change_title": "Resume Conversation widget now available in Studio",
+      "change_body": "Twilio Studio logo Apr 29, 2026 Studio Resume Conversation widget now available in Studio Studio now includes the Resume Conversation widget, which allows outbound Studio flows to connect to an existing Twilio Conversation. This widget fetches an existing Conversation, lists its participants, and configures Studio to continue the flow when inbound messages are received. Note that this widget is designed for REST API triggered flows. Only one Conversation can exist per execution. For more information, see our Resume Conversation widget docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-002",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 23, 2026",
+      "published_at": "2026-04-23",
+      "change_title": "Elastic SIP Trunking - Pass on 603+ Reason Header Information",
+      "change_body": "Twilio Elastic SIP Trunking logo Apr 23, 2026 GA Elastic SIP trunking Elastic SIP Trunking - Pass on 603+ Reason Header Information Starting 23rd April 2026, Twilio will start passing on the \u201cReason\u201d header for Elastic SIP Trunking outbound calls (Trunking Termination calls) that are rejected by Carriers based on  Network Analytics with a SIP error response 603 Network Blocked. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-003",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 21, 2026",
+      "published_at": "2026-04-21",
+      "change_title": "Flex UI 2.17.0 is now available",
+      "change_body": "Twilio Flex logo Apr 21, 2026 Flex Flex UI 2.17.0 is now available We\u2019re excited to announce that Flex UI 2.17.0 is now available. This release includes a number of enhancements and bug fixes. For complete details, see the Flex UI release notes for 2.17.0 . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-004",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 21, 2026",
+      "published_at": "2026-04-21",
+      "change_title": "Intelligent Alerts for Twilio Messaging is now Generally Available",
+      "change_body": "Twilio Messaging logo Apr 21, 2026 Messaging GA Programmable Messaging API Intelligent Alerts for Twilio Messaging is now Generally Available Intelligent Alerts is now GA for all Twilio Messaging customers sending SMS traffic. It uses anomaly detection to automatically monitor your messaging traffic for unusual spikes in selected error codes, helping you identify potential delivery issues faster. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-005",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 21, 2026",
+      "published_at": "2026-04-21",
+      "change_title": "Twilio Java Helper Library Major Version Release 12.x.x",
+      "change_body": "Twilio logo Apr 21, 2026 Developer Insights Twilio Java Helper Library Major Version Release 12.x.x We released a new major version of the Twilio Java Helper Library on April 21, 2026. This release adds JDK 21 build and test support, bringing official compatibility with the latest Java LTS runtime. The library continues to support Java 8 and above; no runtime upgrade is required. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-006",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 20, 2026",
+      "published_at": "2026-04-20",
+      "change_title": "Twilio Node Helper Library Major Version Release 6.x.x",
+      "change_body": "Twilio logo Apr 20, 2026 Developer Insights Twilio Node Helper Library Major Version Release 6.x.x We're releasing a new major version of the Twilio Node Helper Library. To keep our customers' integrations secure, we're dropping support for Node.js versions 14 through 19, all of which have reached end of life and no longer receive security updates from the Node.js foundation. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-007",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 13, 2026",
+      "published_at": "2026-04-13",
+      "change_title": "Transit CallerID Sunset: Migrate to Verified CallerID or Immutable Call Forwarding Before May 31, 2026",
+      "change_body": "Twilio Elastic SIP Trunking logo Apr 13, 2026 Elastic SIP trunking Transit CallerID Sunset: Migrate to Verified CallerID or Immutable Call Forwarding Before May 31, 2026 Starting May 31, 2026, Twilio will begin sunsetting the Transit CallerID feature. Customers currently using Transit CallerID to present a different phone number than the one they're calling from will need to migrate to an alternative before this date. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-008",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "TCPA Known Litigators Check is now available in Compliance Toolkit",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Beta Messaging TCPA Known Litigators Check is now available in Compliance Toolkit The TCPA Known Litigators Check is now available within Compliance Toolkit to help safeguard your messaging by\u00a0identifying and blocking messages to phone numbers believed to be associated with individuals or entities with a history of filing TCPA-related legal actions. This safeguard intelligently filters non-essential communications, such as marketing/promotional messages to phone numbers associated with known litigators, while allowing essential traffic, like transactional alerts, otp, and customer support messages, to reach the recipient. When a message is blocked by this feature, Twilio will return Error Code 30640 . Learn more about this feature and how to enable it in our documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-009",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "Consent Management API is in Public Beta",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Beta Messaging Consent Management API is in Public Beta Consent Management API is now available globally in Public Beta, allowing you to programmatically sync, store, update, and manage end-user consent preferences across RCS, SMS, and MMS channels. This API acts as a centralized source of truth for managing consent preferences, enabling you to seamlessly integrate consent data from external systems like CRMs or web forms directly into Twilio. Note that consent states updated via this API for a given Messaging Service are automatically enforced across all three unified channels (RCS/SMS/MMS) to ensure compliance, without requiring any code changes. Learn more about this feature and how to enable it in our documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-010",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "Specify your SMS fallback sender when sending RCS messages",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Messaging Programmable Messaging API Rich Communication Services Specify your SMS fallback sender when sending RCS messages You can now specify the SMS or MMS sender Twilio uses when an RCS message fails to deliver using the new \"FallbackFrom\" parameter in your /Messages API request. The FallbackFrom sender must be in the same account SID, but does not need to be in your Messaging Service's sender pool. This can be useful if you need fallback messages to come from a specific number, instead of relying on Twilio's automatic selection. You can also use this to send from one RCS sender representing your brand, with different fallback numbers per department, store, or representative. For more information, please see our docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-011",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "Country Code Geomatch now supports RCS (Beta)",
+      "change_body": "Twilio Programmable Messaging logo Apr 09, 2026 Programmable Messaging API Rich Communication Services Messaging Beta Country Code Geomatch now supports RCS (Beta) The Country Code Geomatch feature within Messaging Services now supports RCS in a public beta. If you have distinct RCS senders approved per country, you can add each of them to the sender pool of a single Messaging Service. When you send from that Messaging Service, Twilio will select the RCS sender that matches the country of your recipient\u2019s phone number. Previously, each Messaging Service supported only one RCS sender, which meant customers sending to recipients in multiple countries had to maintain separate Messaging Services and build their own routing logic. RCS Geomatch removes that requirement. For more information, see the Messaging Services\u2019 docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-012",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "ConversationRelay Payment Card Industry (PCI) Compliance",
+      "change_body": "Twilio Conversations logo Apr 09, 2026 GA ConversationRelay Voice API ConversationRelay Payment Card Industry (PCI) Compliance Twilio ConversationRelay now supports Payment Card Industry (PCI) compliant Voice workflows when configured with PCI-compliant TTS (text-to-speech) and STT (speech-to-text) providers. Please refer to Twilio's Responsibility Matrix to see a list of PCI-compliant TTS/STT vendors and for further information. To learn more about ConversationRelay please see the docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-013",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 09, 2026",
+      "published_at": "2026-04-09",
+      "change_title": "AT&T phone numbers can now be added as RCS test devices",
+      "change_body": "Twilio Messaging logo Apr 09, 2026 Messaging Programmable Messaging API Rich Communication Services AT&T phone numbers can now be added as RCS test devices Twilio Programmable Messaging now supports adding AT&T test numbers to your RCS sender. You can now prototype and test your RCS sender on all major US carriers. Once you\u2019re ready to use RCS for production traffic, submit your RCS compliance information and our operations team will guide you through the carrier approval process Go to Console to get started now. For more information, see our docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-014",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 06, 2026",
+      "published_at": "2026-04-06",
+      "change_title": "OAuth for Twilio APIs is now in GA",
+      "change_body": "Twilio logo Apr 06, 2026 Twilio Platform GA OAuth for Twilio APIs is now in GA Twilio Communications APIs now support OAuth 2.0. Upgrading to OAuth 2.0 makes your applications more secure than using traditional API keys or Auth tokens. Here is why: Short-lived tokens: OAuth 2.0 generates short-lived access tokens instead of static, long-lasting credentials. Scoped access: Each token only works with the specific APIs it was issued for, so a compromised token doesn't expose everything. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-015",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 06, 2026",
+      "published_at": "2026-04-06",
+      "change_title": "A2P 10DLC campaign registration will require privacy policy and terms & conditions URLs starting June 30, 2026",
+      "change_body": "Twilio logo Apr 06, 2026 Industry Insights A2P 10DLC campaign registration will require privacy policy and terms & conditions URLs starting June 30, 2026 Starting June 30, 2026, PrivacyPolicyUrl and TermsAndConditionsUrl will be required fields when registering a new A2P 10DLC campaign via the Twilio Messaging REST API. Campaign creation requests that don\u2019t include both fields will be rejected during campaign review. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-016",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 05, 2026",
+      "published_at": "2026-04-05",
+      "change_title": "Branded Calling Insights: Canada, United Kingdom, & Germany",
+      "change_body": "Twilio Programmable Voice logo Apr 05, 2026 Beta Voice API Branded Calling Insights: Canada, United Kingdom, & Germany Branded Calling Insights for Canada, the United Kingdom, and Germany are now live in the US1 region. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-017",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 01, 2026",
+      "published_at": "2026-04-01",
+      "change_title": "Verify Events: Message Status Event Stream V2 released with new Tags parameter",
+      "change_body": "Twilio Verify logo Apr 01, 2026 Verify Event Streams Verify Events: Message Status Event Stream V2 released with new Tags parameter V2 of Verify Message Status events is now available. This version adds a \"tags\" parameter to the event stream. By including key-value pairs in your Start New Verification request, you can now pass custom metadata through to your stream for better tracking. Check out the Message Status Stream guide to get started. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-018",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 01, 2026",
+      "published_at": "2026-04-01",
+      "change_title": "Verify Events: Verification Stream (all versions) will no longer provide updated message delivery status or error code information",
+      "change_body": "Twilio Verify logo Apr 01, 2026 Verify Event Streams Verify Events: Verification Stream (all versions) will no longer provide updated message delivery status or error code information New customers subscribing to the Verification Event stream will no longer provide updates on the delivery_status for each send_code_attempt and its value will be set to a static status of SENT. The error_code attribute will also be removed from each attempt. To obtain updates on message delivery status, new subscribers should now use the new Message Status Event Stream. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-019",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Apr 01, 2026",
+      "published_at": "2026-04-01",
+      "change_title": "Verify Events: Verification Event Stream V3 released with new Tags parameter",
+      "change_body": "Twilio Verify logo Apr 01, 2026 Verify Event Streams Verify Events: Verification Event Stream V3 released with new Tags parameter Verify Event's Verification stream has a new version 3 that includes a new \"tags\" parameter in each attempt. This set of custom tags will appear in the event stream when you include a key value pair in the tags parameter of the Start New Verification request. To learn more, please visit our Verification Status Stream guide . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-020",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 31, 2026",
+      "published_at": "2026-03-31",
+      "change_title": "Twilio integration with Salesforce Service Cloud Voice is live on AppExchange",
+      "change_body": "Twilio logo Mar 31, 2026 Twilio integration with Salesforce Service Cloud Voice is live on AppExchange We\u2019re excited to announce that Twilio\u2019s integration with Salesforce Service Cloud Voice is GA and listed on the AppExchange . This release comes with the following enhancements: External Call Transfers: Agents can now transfer calls to external phone numbers. Supervisor Barge & Listen: Supervisors can now monitor live calls and \u201cbarge in\u201d to assist agents during critical customer interactions. Toggle Real-Time Transcription: Administrators can enable or disable real-time transcription based on specific privacy requirements or workflow preferences. To learn more about setup, please see the setup guide . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-021",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 31, 2026",
+      "published_at": "2026-03-31",
+      "change_title": "Voice Insights: Trust & Engagement Insights and Reports API (GA)",
+      "change_body": "Twilio Programmable Voice logo Mar 31, 2026 GA Voice API Voice Insights: Trust & Engagement Insights and Reports API (GA) Voice Insights Trust & Engagement Insights and its companion Reports API are now Generally Available. This combined release provides a comprehensive solution for managing outbound calling health and campaign ROI. Trust & Engagement Insights offers a specialized Twilio Console dashboard to detect behaviors triggering spam labeling, identify blocked calls, and optimize dialing windows with a best-time-to-call heatmap. Users can quantify campaign effectiveness through a visual engagement funnel and measure the ROI of trust investments like Branded Calls . The Reports API serves as a zero-infrastructure companion, allowing you to programmatically retrieve these same aggregated metrics\u2014per account or per phone number\u2014with a single call. By outsourcing data processing to Twilio, you can accelerate decision-making and reduce operational costs by up to 90%. Key Benefits: Holistic Health: Monitor Trust & Engagement scores to proactively mitigate spam labeling and blocks. Performance Optimization: Use heatmaps and human-answer rates to refine dialing strategies. Programmatic Access: Use the Reports API to build custom dashboards or integrate metrics into your own internal tools. ROI Attribution: Compare branded vs. unbranded call performance to justify trust product investments. These features are available exclusively as part of Voice Insights Advanced Features . Learn more in our Trust & Engagement Insights and the Reports API documentation. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-022",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 29, 2026",
+      "published_at": "2026-03-29",
+      "change_title": "Twilio SCIM API",
+      "change_body": "Twilio logo Mar 29, 2026 Twilio Platform GA Twilio SCIM API Twilio SCIM API is now Generally Available (GA). You can now automate user provisioning and deprovisioning directly from your Identity Provider (IdP), keeping Twilio access in sync as your team grows and changes. Connect your IdP to Twilio using the SCIM 2.0 standard by creating an OAuth application in the Twilio Admin Center . Use the access token to manage users via the SCIM API endpoints\u2014create new Twilio users, update user details, and deactivate access automatically. Create a new OAuth application using the authorization code grant type with the required SCIM scopes. Use the access token to manage users via the SCIM API endpoints \u2014create Twilio users, update user details, and deactivate access automatically Okta is supported out of the box; Azure AD and Google Workspace require custom setup. To learn more about the SCIM API, please check our docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-023",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Add a Flex Instance to existing Twilio account or subaccount",
+      "change_body": "Twilio Flex logo Mar 26, 2026 GA Flex Add a Flex Instance to existing Twilio account or subaccount We are excited to announce that Flex instances can now be added to any existing Twilio account or subaccount.\u00a0Key features include: Reuse existing resources: You can now add Flex to any existing (non-Flex) Twilio account. This allows you to leverage existing phone numbers and Studio flows without the need for time-consuming resource migrations. Subaccount support: Flex instances can now be deployed within Twilio subaccounts. This is ideal for managing distinct Flex environments for: Regional or departmental deployments: Separate instances for different countries or regions or departments like sales or support. SDLC environments: Clear separation between Dev, Staging and Production. Tenant isolation:\u00a0ISVs can provide strict data and configuration isolation for end-customers within a multi-tenant architecture. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-024",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Flex SDK is GA",
+      "change_body": "Twilio Flex logo Mar 26, 2026 GA Flex Flex SDK is GA We are thrilled to announce that the Flex SDK has officially moved to GA. The Flex SDK enables embedding Twilio Flex contact center capabilities into any web application. This release includes: The SDK is now significantly more lightweight. This version requires a minimum Node.js version 20. Bug fixes and enhancements. For details, see the Flex SDK docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-025",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Configure Part of Audience to import audience conditions in Segment",
+      "change_body": "Twilio logo Mar 26, 2026 Segment Configure Part of Audience to import audience conditions in Segment In Segment, when building an audience based on audience membership, you can use existing audiences as criteria for creating new audiences. You can include or exclude profiles based on their membership in other audiences, allowing you to generate more specific audience segments. You can configure your conditions with: Import audience conditions: This copies the conditions from the referenced audience and generates a combined SQL query. The audience runs independently, even if you disable the original audience or update it later. Use this option when you need the freshest compute result, since this eliminates the Profile Sync delay (about 1 hour). Use audience membership traits: This references the original audience membership traits, so it may take extra time to update if that audience needs to recompute. Use this option if the base audience membership doesn\u2019t need to be recomputed every time, in order to save on compute costs. To learn more, see our Linked Audiences docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-026",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Detect entity context changes with data freshness for Linked Audiences in Segment",
+      "change_body": "Twilio logo Mar 26, 2026 Segment Detect entity context changes with data freshness for Linked Audiences in Segment In Segment, Linked Audiences now supports data freshness detection for Identify events. When you configure an activation with the new \"Profile enters or exits audience or entity values changed\" trigger, Segment detects changes to entity context data between runs and emits an Identify event for affected profiles \u2014 even if their audience membership hasn't changed. This keeps enrichment values up to date in Braze, Customer.io, and AWS S3, making it easier to power time-sensitive journeys like past-due reminders, onboarding sequences, and abandoned cart campaigns. To learn more, see our Linked Audiences docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-027",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 26, 2026",
+      "published_at": "2026-03-26",
+      "change_title": "Create entity-based Linked Audiences in Segment",
+      "change_body": "Twilio logo Mar 26, 2026 Segment Create entity-based Linked Audiences in Segment In Segment, you can now choose to build entity-based Linked Audiences, explicitly scoped to entities such as accounts, businesses, or households. Once users select the activation target upfront, the builder dynamically adapts, ensuring conditions, operators, and validations match user expectations for that specific entity. When you preview your Linked Audience, you'll see the count of audience members who meet the criteria and a sample of matching entities. To learn more, see our Linked Audiences docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-028",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 25, 2026",
+      "published_at": "2026-03-25",
+      "change_title": "RCS support now available in Studio",
+      "change_body": "Twilio Studio logo Mar 25, 2026 Studio RCS support now available in Studio Twilio Studio now natively supports RCS (rich communication services) for both outbound and incoming message flows. This means you can now build and automate rich, branded, and interactive messaging experiences directly within Studio, leveraging all the benefits of RCS\u2014such as rich media, card crousels, and webviews\u2014without the need for workarounds or custom integrations. For configuration details and best practices, see our documentation: Get started with RCS messaging Use RCS messaging with Studio Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-029",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 19, 2026",
+      "published_at": "2026-03-19",
+      "change_title": "Start Conversation widget now available in Studio",
+      "change_body": "Twilio Studio logo Mar 19, 2026 Studio Start Conversation widget now available in Studio Studio now includes the Start Conversation widget, which enables Studio flows to initiate a two-way Twilio Conversation without requiring custom code or direct API calls. This widget creates a Conversation with a single participant and configures Studio to continue the flow when inbound messages are received. Note that this widget is only for outbound/REST API triggered flows. Inbound flows already support Twilio Conversations without the Start Conversation widget. For more information, see our Start Conversation widget docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-030",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 17, 2026",
+      "published_at": "2026-03-17",
+      "change_title": "Increased MMS rate limits for A2P 10DLC Phone Numbers in the U.S. starting March 18, 2026",
+      "change_body": "Twilio Messaging logo Mar 17, 2026 Messaging Developer Insights Increased MMS rate limits for A2P 10DLC Phone Numbers in the U.S. starting March 18, 2026 Starting March 18, 2026, MMS rate limits for Application-to-Person (A2P) U.S. 10-digit long code (10DLC) numbers are determined by Brand Trust Score and Campaign use case, replacing the previous fixed account-level cap of 1 message per second (MPS). Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-031",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 15, 2026",
+      "published_at": "2026-03-15",
+      "change_title": "Twilio Now Supports Unified Opt-Outs across RCS, SMS, and MMS channels",
+      "change_body": "Twilio Messaging logo Mar 15, 2026 Messaging GA Twilio Now Supports Unified Opt-Outs across RCS, SMS, and MMS channels Twilio Programmable Messaging automatically unifies opt-out management across RCS, SMS, and MMS channels. When an end-user replies with any opt-out keywords (such as STOP, CANCEL, or UNSUBSCRIBE etc) to an RCS message, Twilio automatically enforces that opt-out for all future SMS or MMS messages sent from that same Sender or Messaging Service. Conversely, opt outs on SMS or MMS will automatically block future RCS messages. Any attempt to message an opted-out user across these unified channels will now fail and return Error 21610 . This cross-channel compliance is active by default to protect your sender reputation, prevent accidental messaging on fallback channels, and requires no code changes to implement. For more information, read our documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-032",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 09, 2026",
+      "published_at": "2026-03-09",
+      "change_title": "SFMC Extension Async Action",
+      "change_body": "Twilio logo Mar 09, 2026 SFMC Extension Async Action This new action supports async batch for SFMC destination extensions (Without observability) Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-033",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 06, 2026",
+      "published_at": "2026-03-06",
+      "change_title": "ConversationRelay widget is now available in Studio",
+      "change_body": "Twilio Studio logo Mar 06, 2026 Studio ConversationRelay widget is now available in Studio Studio now includes a ConversationRelay widget that allows you to connect live voice calls directly to a WebSocket server (that you provide) using Twilio ConversationRelay. This widget: Exposes ConversationRelay configuration options Supports custom parameters and voice controls Provides Success and Failed transitions for orchestrating session outcomes within Studio flows For more information, see our ConversationRelay widget docs . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-034",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 06, 2026",
+      "published_at": "2026-03-06",
+      "change_title": "More actionable error codes for A2P 10DLC Campaign registrations",
+      "change_body": "Twilio Messaging logo Mar 06, 2026 Messaging More actionable error codes for A2P 10DLC Campaign registrations Starting March 23, 2026 , we\u2019ll begin rolling out more specific and detailed error codes for US A2P 10DLC Campaign registrations . These new codes are designed to give you clearer, more actionable feedback when a campaign is rejected or requires an edit - helping you resolve compliance issues faster and get your messaging live. The existing error codes will still be supported, but these new granular codes provide the specific context needed for rapid troubleshooting. What\u2019s changing? Currently, A2P 10DLC rejection messages can sometimes be broad, making it difficult to identify the exact compliance blocker. With this update, you\u2019ll see granular error codes that pinpoint the specific reason. These new codes will appear in: API Responses Event Streams Twilio Console (Campaign Details Page) What this means for you If you have built custom logic or processes to handle A2P 10DLC registration errors, we recommend reviewing your error mapping. Updating your tools to reflect these new, specific codes will allow your end-customers and operations teams to respond to rejections with much higher precision. For a full list of the new codes and their meanings, please refer to the Support Article on Campaign Rejections . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-035",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 04, 2026",
+      "published_at": "2026-03-04",
+      "change_title": "Twilio end-user certificates for all REST API endpoints will be rotated on April 8, 2026",
+      "change_body": "Twilio logo Mar 04, 2026 Developer Insights Twilio end-user certificates for all REST API endpoints will be rotated on April 8, 2026 Security and reliability go hand in hand, and we want to make sure your applications keep running smoothly while we work in the background to keep things safe. That\u2019s why on April 8, 2026, the end-user certificate for all Twilio REST API endpoints will be rotated. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-036",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Mar 03, 2026",
+      "published_at": "2026-03-03",
+      "change_title": "Upcoming cipher suite list update for all Twilio REST API endpoints on June 3, 2026",
+      "change_body": "Twilio logo Mar 03, 2026 Twilio Platform Upcoming cipher suite list update for all Twilio REST API endpoints on June 3, 2026 Security standards are always evolving, and we want to ensure your Twilio applications are using the strongest protection available. We're extending the deadline for these changes and customers now have until June 3, 2026, to update their setups with the ciphers listed below. We\u2019ll continue accepting legacy cipher traffic during that window so customer applications keep running without interruption. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-037",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 27, 2026",
+      "published_at": "2026-02-27",
+      "change_title": "Verify Events: Message Status Event Types Pilot",
+      "change_body": "Twilio Verify logo Feb 27, 2026 Verify Event Streams Verify Events: Message Status Event Types Pilot Verify Events now supports message status events in real time, providing information on the message status of verifications. Available message status events include DELIVERED, UNDELIVERED, SENT, READ and FAILED statuses. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-038",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 26, 2026",
+      "published_at": "2026-02-26",
+      "change_title": "Introducing RCS Messaging to Canada",
+      "change_body": "Twilio Messaging logo Feb 26, 2026 Messaging Programmable Messaging API Introducing RCS Messaging to Canada Twilio Programmable Messaging now supports RCS messaging to Canadian phone numbers. You can now request RCS Sender approval on available Canadian carriers. To start sending branded RCS messages using Twilio Programmable Messaging, go to the Twilio Console to create, test and submit an RCS Sender. Note that while all brands can submit RCS Senders for carrier approval, Twilio cannot provide an SLA or guarantee Sender approval by carriers. For more information, see our RCS documentation . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-039",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 24, 2026",
+      "published_at": "2026-02-24",
+      "change_title": "Opt in to a faster, refreshed Studio canvas experience (beta)",
+      "change_body": "Twilio Studio logo Feb 24, 2026 Studio Opt in to a faster, refreshed Studio canvas experience (beta) We\u2019re introducing a refreshed, easier-to-use Studio canvas in public beta. This update offers a snappier building experience and an updated design with zero impact on your existing flow logic. What\u2019s new High-performance interactions: The new canvas is built for speed, delivering smooth panning, zooming, and dragging especially for workflows with hundreds of widgets. Modernized look and feel: We've overhauled the visual interface to align with modern Twilio UX standards, featuring updated node styling, improved spacing, and cleaner typography. Safe, side-by-side testing: Explore the new UI with total confidence. This update maintains full feature parity with the classic canvas, ensuring your widgets and flow logic work exactly as they did before. How to opt in Ready to try it out? You\u2019ll find a banner at the top of your Studio page with an option to Try Studio\u2019s new canvas. Turning on this option enables the new canvas experience just for you, without affecting the view for the rest of your team. If you need to switch back at any time, turn off the new canvas option at the top of the page to return to the classic canvas. Feedback We want to hear from you! Please help us shape the future of Studio by sharing your thoughts about the updated Studio canvas . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-040",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 24, 2026",
+      "published_at": "2026-02-24",
+      "change_title": "New Guided Compliance Registration Experience for RCS Business Messaging",
+      "change_body": "Twilio RCS Messaging Feb 24, 2026 Rich Communication Services Developer Insights New Guided Compliance Registration Experience for RCS Business Messaging RCS Business Messaging now has a redesigned end-to-end compliance registration flow. The new console experience collects all Google and U.S. carrier requirements in one guided session, shows country-level pricing, gives customers visibility into the status of their submission, and accelerates approvals through automated carrier and verification integrations. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-041",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 19, 2026",
+      "published_at": "2026-02-19",
+      "change_title": "Twilio Functions: Node.js v22 becomes the default runtime on June 11, 2026",
+      "change_body": "Twilio Developer Center logo Feb 19, 2026 Serverless Developer Insights Twilio Functions: Node.js v22 becomes the default runtime on June 11, 2026 Starting June 11, 2026, Node.js v20 support in Twilio Functions will end. Any new Functions that you create or deploy after that date will default to Node.js v22. Existing Functions will keep running on Node.js v20, and will only move to v22 when you choose to redeploy them. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-042",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 19, 2026",
+      "published_at": "2026-02-19",
+      "change_title": "Changes to Public Certificate Authority EKU for SIP over TLS",
+      "change_body": "Twilio Elastic SIP Trunking logo Feb 19, 2026 Developer Insights Elastic SIP trunking Changes to Public Certificate Authority EKU for SIP over TLS Starting May 1, 2026, Twilio\u2019s public Certificate Authority will no longer include the Client Authentication Extended Key Usage (EKU) extension in the security certificates they issue. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-043",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 18, 2026",
+      "published_at": "2026-02-18",
+      "change_title": "Flex UI 2.16.0 is now available",
+      "change_body": "Twilio Flex logo Feb 18, 2026 Flex Flex UI 2.16.0 is now available We\u2019re pleased to announce that Flex UI 2.16.0 is now available. This release includes a number of bug fixes. For complete details, see the Flex UI release notes for 2.16.0 . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-044",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 18, 2026",
+      "published_at": "2026-02-18",
+      "change_title": "[U.S. A2P 10DLC] Campaign Registration - Privacy Policy & Terms & Conditions URL Fields Now Available",
+      "change_body": "Twilio Messaging logo Feb 18, 2026 Messaging [U.S. A2P 10DLC] Campaign Registration - Privacy Policy & Terms & Conditions URL Fields Now Available To support compliance and improve campaign approval rates, Twilio is introducing new fields during U.S. A2P 10DLC Campaign registration. What\u2019s Changing? When registering a Campaign, you must now provide: Privacy Policy URL\u00a0\u2013 A valid, publicly accessible link to your privacy policy Terms & Conditions URL\u00a0\u2013 A valid, publicly accessible link to your service terms. These are now dedicated fields in the registration flow. Console Updates In the Twilio Console, you\u2019ll see new fields in the Campaign registration form where you can enter your Privacy Policy and Terms & Conditions URLs directly. API Updates For programmatic registrations, these fields are now supported: Setup:\u00a0Values can be passed during the Campaign create request. Providing the specific request header during the Campaign create call will return these fields in the API response. Recommendation:\u00a0While the API currently allows flexibility, we highly recommend including these links in all new registration requests to avoid potential vetting failures. Why This Matters Previously, this information was required and\u00a0 requested within the Message Flow description. Providing dedicated, direct links ensures your Campaigns get approved faster and reduce the risk of rejection. To learn more about U.S. A2P 10DLC registration, please review our documentation and Support article on Campaign approval requirements . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-045",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 18, 2026",
+      "published_at": "2026-02-18",
+      "change_title": "WhatsApp usernames: New Business Scoped User ID (BSUID) field required starting June 2026",
+      "change_body": "Twilio WhatsApp Business API logo Feb 18, 2026 Developer Insights WhatsApp Business API WhatsApp usernames: New Business Scoped User ID (BSUID) field required starting June 2026 Starting in June 2026, WhatsApp will start rolling out usernames, an optional feature that allows users to hide their phone numbers when messaging or calling businesses. When a user adopts a username, their phone number may no longer appear in webhook payloads. Instead, a Business Scoped User ID (BSUID) will be provided in the to and from field, as well as the new\u00a0ExternalUserId\u00a0field. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-046",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 17, 2026",
+      "published_at": "2026-02-17",
+      "change_title": "Business Registration Numbers Required for Toll-Free Messaging Traffic",
+      "change_body": "Twilio Messaging logo Feb 17, 2026 Messaging Business Registration Numbers Required for Toll-Free Messaging Traffic To improve message reliability and security, we are updating the Toll-Free Verification process to require business registration numbers. Starting February 17, 2026 , a business registration number for all business types expect sole proprietorships will be required for all new Toll-Free submissions. These fields are available now in Console and API. To learn more about\u00a0\u00a0business registration number requirements check out our Toll-Free Verification API Docs and Support Article . Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-047",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 13, 2026",
+      "published_at": "2026-02-13",
+      "change_title": "Campaign Verify Token Requirement for Toll-Free Messaging Political Traffic",
+      "change_body": "Twilio Messaging logo Feb 13, 2026 Messaging Campaign Verify Token Requirement for Toll-Free Messaging Political Traffic To maintain compliance with industry standards for platform integrity, all 527 organizations using toll-free numbers for political messaging must now provide a Campaign Verify (CV) Auth Token. February 17, 2026 - All new political Toll-free verifications from 527 organizations require a valid CV\u00a0Auth Token to register and a CV\u00a0Auth Token needs to be added to existing verifications. January 7, 2026 -\u00a0Support for CV Auth Tokens launched in Twilio Console and API To learn more about Campaign Verify Token requirements check out our Toll-Free Verification API Docs and the Campaign Verify FAQ Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-048",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 09, 2026",
+      "published_at": "2026-02-09",
+      "change_title": "Twilio REST API certificates moving to AWS Certificate Manager (ACM) starting January 26, 2027",
+      "change_body": "Twilio logo Feb 09, 2026 Twilio Platform Industry Insights Twilio REST API certificates moving to AWS Certificate Manager (ACM) starting January 26, 2027 We're transitioning TLS certificate management for Twilio's classic HTTP REST APIs from manually managed DigiCert certificates to AWS Certificate Manager (ACM). This change prepares Twilio for industry-wide changes that will reduce maximum certificate lifespans to 47 days by 2029. Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-049",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Feb 04, 2026",
+      "published_at": "2026-02-04",
+      "change_title": "Deprecation of legacy Twilio API domain patterns",
+      "change_body": "Twilio logo Feb 04, 2026 Twilio Platform Developer Insights Deprecation of legacy Twilio API domain patterns Starting April 28, 2026, we\u2019re deprecating these region-specific API domain patterns: api.ie1.twilio.com api.au1.twilio.com api.br1.twilio.com api.de1.twilio.com api.jp1.twilio.com api.sg1.twilio.com api.us2.twilio.com Learn more",
+      "change_type_raw": null
+    },
+    {
+      "entry_id": "twilio-050",
+      "source_id": "twilio",
+      "source": "Twilio Changelog",
+      "version_or_date": "Jan 30, 2026",
+      "published_at": "2026-01-30",
+      "change_title": "Verification Attempt DLR Event Types to be Restricted",
+      "change_body": "Twilio Verify logo Jan 30, 2026 Verify Event Streams Verification Attempt DLR Event Types to be Restricted The Event Types will be\u00a0restricted\u00a0after 30 January 2026 at 22:00 UTC. Learn more about using restricted Event Types in Restricted Event Types . If you delete any of your existing subscriptions or remove one of the restricted Event Types, you will not be able to create a new subscription or add the restricted Event Types back. Learn more",
+      "change_type_raw": null
+    }
+  ],
+  "cutoff_date": "2026-01-30",
+  "total_parsed": 60,
+  "recent_count": 51
+}

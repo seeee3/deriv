@@ -1,0 +1,45 @@
+{
+  "affected_functions": [
+    {
+      "function_name": "create_payment_intent",
+      "affected": true,
+      "breaking_detail": "The removal of `stripeMethod` and standardization of function arguments may affect how the `PaymentIntent.create` method is called, especially if it previously relied on callback support or a different argument structure.",
+      "suggested_fix_summary": "Ensure that the function arguments are passed correctly according to the new API method signatures.",
+      "related_entry_ids": [
+        "stripe_node-014"
+      ]
+    },
+    {
+      "function_name": "list_recent_charges",
+      "affected": true,
+      "breaking_detail": "The removal of per-request host override may affect how the `Charge.list` method is called if a custom host was previously specified in the request options.",
+      "suggested_fix_summary": "Update the client configuration to set the host instead of passing it per request.",
+      "related_entry_ids": [
+        "stripe_node-015"
+      ]
+    },
+    {
+      "function_name": "create_customer",
+      "affected": true,
+      "breaking_detail": "The change in the API version and the removal of callback support may affect how the `Customer.create` method is invoked, particularly if it relies on any deprecated features.",
+      "suggested_fix_summary": "Review the method call to ensure compliance with the new API version and argument handling.",
+      "related_entry_ids": [
+        "stripe_node-020",
+        "stripe_node-014"
+      ]
+    }
+  ],
+  "unaffected_functions": [],
+  "analysis_notes": "All functions in the codebase snippet interact with the Stripe API, and the high-risk changes indicate significant adjustments in how API methods are called and structured. Each function may require updates to align with the new API standards and practices.",
+  "high_risk_entries_analysed": [
+    "stripe_node-012",
+    "stripe_node-014",
+    "stripe_node-015",
+    "stripe_node-020",
+    "stripe_node-021",
+    "stripe_node-022",
+    "stripe_node-023",
+    "stripe_node-024",
+    "stripe_node-027"
+  ]
+}

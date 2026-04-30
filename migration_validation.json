@@ -1,0 +1,26 @@
+{
+  "validation_results": [
+    {
+      "function_name": "create_payment_intent",
+      "valid": true,
+      "syntax_error": null,
+      "ready_to_apply": true,
+      "code_length": 278
+    },
+    {
+      "function_name": "list_recent_charges",
+      "valid": true,
+      "syntax_error": null,
+      "ready_to_apply": true,
+      "code_length": 203
+    },
+    {
+      "function_name": "create_customer",
+      "valid": true,
+      "syntax_error": null,
+      "ready_to_apply": true,
+      "code_length": 155
+    }
+  ],
+  "all_valid": true
+}

@@ -1,0 +1,89 @@
+{
+  "snapshot_entry_count": 34,
+  "delta_entry_count": 2,
+  "delta_entry_ids": [
+    "stripe_node-delta-001",
+    "stripe_node-delta-002"
+  ],
+  "fabricated_entries": [
+    {
+      "entry_id": "stripe_node-delta-001",
+      "source_id": "stripe_node",
+      "source": "Stripe Node.js SDK",
+      "version_or_date": "v99.0.0-delta",
+      "published_at": "2026-04-30",
+      "change_title": "[FABRICATED] stripe.PaymentIntent.create now requires idempotency_key",
+      "change_body": "BREAKING: All PaymentIntent.create calls must include an idempotency_key parameter to prevent duplicate charges. Calls without this parameter will now raise a StripeInvalidRequestError.",
+      "change_type_raw": "breaking"
+    },
+    {
+      "entry_id": "stripe_node-delta-002",
+      "source_id": "stripe_node",
+      "source": "Stripe Node.js SDK",
+      "version_or_date": "v99.0.0-delta",
+      "published_at": "2026-04-30",
+      "change_title": "[FABRICATED] stripe.Charge.list deprecated in favour of stripe.PaymentIntent.list",
+      "change_body": "DEPRECATION: stripe.Charge.list is deprecated and will be removed in v100. Migrate to stripe.PaymentIntent.list with status filter. stripe.Charge.list will return a deprecation warning header.",
+      "change_type_raw": "deprecation"
+    }
+  ],
+  "delta_classified": [
+    {
+      "entry_id": "stripe_node-delta-001",
+      "change_type": "breaking",
+      "breaking_risk": "high",
+      "affects_auth": false,
+      "affects_billing": false,
+      "affects_data_model": false,
+      "rationale": "The requirement for an idempotency_key in PaymentIntent.create calls introduces a significant change that can lead to errors if not addressed, hence classified as breaking with high risk."
+    },
+    {
+      "entry_id": "stripe_node-delta-002",
+      "change_type": "deprecation",
+      "breaking_risk": "none",
+      "affects_auth": false,
+      "affects_billing": false,
+      "affects_data_model": false,
+      "rationale": "The deprecation of stripe.Charge.list in favor of stripe.PaymentIntent.list does not immediately break functionality but encourages migration, thus classified as deprecation with no breaking risk."
+    }
+  ],
+  "verification": {
+    "only_new_entries_processed": true,
+    "snapshot_entry_ids_unchanged": [
+      "stripe_node-000",
+      "stripe_node-001",
+      "stripe_node-002",
+      "stripe_node-003",
+      "stripe_node-004",
+      "stripe_node-005",
+      "stripe_node-006",
+      "stripe_node-007",
+      "stripe_node-008",
+      "stripe_node-009",
+      "stripe_node-010",
+      "stripe_node-011",
+      "stripe_node-012",
+      "stripe_node-013",
+      "stripe_node-014",
+      "stripe_node-015",
+      "stripe_node-016",
+      "stripe_node-017",
+      "stripe_node-018",
+      "stripe_node-019",
+      "stripe_node-020",
+      "stripe_node-021",
+      "stripe_node-022",
+      "stripe_node-023",
+      "stripe_node-024",
+      "stripe_node-025",
+      "stripe_node-026",
+      "stripe_node-027",
+      "stripe_node-028",
+      "stripe_node-029",
+      "stripe_node-030",
+      "stripe_node-031",
+      "stripe_node-032",
+      "stripe_node-033"
+    ]
+  }
+}
